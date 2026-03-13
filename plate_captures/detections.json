@@ -1,0 +1,50 @@
+[
+  {
+    "timestamp": "20260313_062605_633305",
+    "plate_raw": "KO07EB4936",
+    "plate_formatted": "KO-07-EB-4936",
+    "plate_type": "Standard",
+    "state_code": "KO",
+    "confidence": "MEDIUM",
+    "vehicle": "Bus",
+    "frame": "plate_captures/frame_20260313_062605_633305_KO07EB4936.jpg",
+    "plate": "plate_captures/plate_20260313_062605_633305_KO07EB4936.jpg",
+    "frame_number": 3
+  },
+  {
+    "timestamp": "20260313_065325_695341",
+    "plate_raw": "WK07CA9035",
+    "plate_formatted": "WK-07-CA-9035",
+    "plate_type": "Standard",
+    "state_code": "WK",
+    "confidence": "MEDIUM",
+    "vehicle": "Bus",
+    "frame": "plate_captures/frame_20260313_065325_695341_WK07CA9035.jpg",
+    "plate": "plate_captures/plate_20260313_065325_695341_WK07CA9035.jpg",
+    "frame_number": 219
+  },
+  {
+    "timestamp": "20260313_070129_161334",
+    "plate_raw": "UK07CA9035",
+    "plate_formatted": "UK-07-CA-9035",
+    "plate_type": "Standard",
+    "state_code": "UK",
+    "confidence": "HIGH",
+    "vehicle": "Bus",
+    "frame": "plate_captures/frame_20260313_070129_161334_UK07CA9035.jpg",
+    "plate": "plate_captures/plate_20260313_070129_161334_UK07CA9035.jpg",
+    "frame_number": 262
+  },
+  {
+    "timestamp": "20260313_070424_222297",
+    "plate_raw": "UX07CA3035",
+    "plate_formatted": "UX-07-CA-3035",
+    "plate_type": "Standard",
+    "state_code": "UX",
+    "confidence": "MEDIUM",
+    "vehicle": "Bus",
+    "frame": "plate_captures/frame_20260313_070424_222297_UX07CA3035.jpg",
+    "plate": "plate_captures/plate_20260313_070424_222297_UX07CA3035.jpg",
+    "frame_number": 299
+  }
+]
